@@ -1,0 +1,9 @@
+{
+  "name": "ton-verset-2027",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Ton Verset de l'Année 2027 · Élargissement Divin — CIEL",
+  "engines": { "node": ">=20" },
+  "dependencies": { "pg": "8.13.1" }
+}
